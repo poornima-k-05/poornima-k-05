@@ -62,14 +62,6 @@ https://github.com/poornima-k-05/Food-Delivery-Bill-Calculator--Version-1-
 
 ---
 
-## 🏆 GitHub Trophies
-
-<p align="center">
-<img src="https://github-profile-trophy.vercel.app/?username=poornima-k-05&theme=radical&no-frame=true&row=1&column=7" />
-</p>
-
----
-
 ## ✨ Fun Fact
 
 > I enjoy learning new technologies and building projects that solve real-world problems.
